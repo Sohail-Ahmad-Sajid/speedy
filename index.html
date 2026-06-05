@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Speedy – Fine Food & Flavors</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══════════════════ NAVBAR ═══════════════════ -->
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#">Sp<span>ee</span>dy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="fa fa-bars" style="color:#12554f"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="nav-link btn-reserve" href="#contact">Reserve a Table</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════ HERO ════════════════════ -->
+<section class="hero" id="home">
+  <div class="container position-relative" style="z-index:1">
+    <div class="row">
+      <div class="col-lg-7">
+        <h1>Where Every Bite<br>Tells a <em>Story</em></h1>
+        <p>Experience the art of fine dining with locally sourced ingredients crafted into unforgettable flavors.</p>
+        <div class="hero-btns d-flex flex-wrap gap-3">
+          <a href="#menu" class="btn btn-primary-custom">Explore Our Menu</a>
+          <a href="#about" class="btn btn-outline-custom">Our Story</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">120+</div>
+            <div class="stat-label">Dishes</div>
+          </div>
+          <div>
+            <div class="stat-num">15yr</div>
+            <div class="stat-label">Experience</div>
+          </div>
+          <div>
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Rating</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ MARQUEE ══════════════════ -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item"><i class="fas fa-utensils"></i> Fresh Ingredients</span>
+    <span class="marquee-item"><i class="fas fa-fire"></i> Wood-Fired Oven</span>
+    <span class="marquee-item"><i class="fas fa-leaf"></i> Farm to Table</span>
+    <span class="marquee-item"><i class="fas fa-wine-glass-alt"></i> Curated Drinks</span>
+    <span class="marquee-item"><i class="fas fa-pepper-hot"></i> Bold Flavors</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Top Rated</span>
+    <span class="marquee-item"><i class="fas fa-utensils"></i> Fresh Ingredients</span>
+    <span class="marquee-item"><i class="fas fa-fire"></i> Wood-Fired Oven</span>
+    <span class="marquee-item"><i class="fas fa-leaf"></i> Farm to Table</span>
+    <span class="marquee-item"><i class="fas fa-wine-glass-alt"></i> Curated Drinks</span>
+    <span class="marquee-item"><i class="fas fa-pepper-hot"></i> Bold Flavors</span>
+    <span class="marquee-item"><i class="fas fa-star"></i> Top Rated</span>
+  </div>
+</div>
+
+<!-- ═══════════════════ FEATURED DISHES ══════════ -->
+<section class="dishes-section" id="menu">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-label">Our Specialties</p>
+      <h2 class="section-title">Dishes Crafted with Passion</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="text-muted" style="max-width:500px;margin:0 auto">Each plate is a canvas — our chefs blend classical techniques with bold imagination.</p>
+    </div>
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600&q=80" alt="Pasta"/>
+            <span class="dish-tag">Chef's Pick</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Truffle Tagliatelle</div>
+            <div class="dish-desc">Hand-rolled pasta, black truffle cream, aged Parmigiano, crispy sage.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 850</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=600&q=80" alt="Salmon"/>
+            <span class="dish-tag">Seafood</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Pan-Seared Salmon</div>
+            <div class="dish-desc">Atlantic salmon, lemon beurre blanc, asparagus, capers & dill oil.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 1,100</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80" alt="Pizza"/>
+            <span class="dish-tag">Popular</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Neapolitan Margherita</div>
+            <div class="dish-desc">Wood-fired dough, San Marzano tomato, buffalo mozzarella, basil.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 700</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&q=80" alt="Dessert"/>
+            <span class="dish-tag">Dessert</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Crème Brûlée</div>
+            <div class="dish-desc">Classic vanilla custard, torched caramel crust, fresh berry compote.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 450</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Steak"/>
+            <span class="dish-tag">Signature</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Grilled Ribeye</div>
+            <div class="dish-desc">Premium beef, rosemary jus, roasted bone marrow butter, truffle fries.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 1,800</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&q=80" alt="Salad"/>
+            <span class="dish-tag">Vegan</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Garden Harvest Bowl</div>
+            <div class="dish-desc">Quinoa, roasted seasonal veggies, tahini drizzle, seeds & sprouts.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 550</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=600&q=80" alt="Burger"/>
+            <span class="dish-tag">Grill</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Speedy Smash Burger</div>
+            <div class="dish-desc">Double smash patty, aged cheddar, caramelized onion, secret sauce.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 750</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <div class="dish-card">
+          <div class="dish-img-wrap">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=600&q=80" alt="Soup"/>
+            <span class="dish-tag">Starter</span>
+          </div>
+          <div class="dish-body">
+            <div class="dish-name">Creamy Tomato Bisque</div>
+            <div class="dish-desc">Velvety tomato cream, fresh herbs, chive oil, sourdough croutons.</div>
+            <div class="dish-footer">
+              <span class="dish-price">Rs. 380</span>
+              <button class="btn btn-add"><i class="fas fa-plus me-1"></i>Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ ABOUT ════════════════════ -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <div class="about-img-grid">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Restaurant Interior" class="about-img-main"/>
+          <img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?w=400&q=80" alt="Chef" class="about-img-accent d-none d-md-block"/>
+        </div>
+      </div>
+      <div class="col-lg-6 offset-lg-1">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">A Legacy of Flavor<br>in Rawalakot</h2>
+        <div class="section-divider"></div>
+        <p class="text-muted mb-4" style="line-height:1.85">
+          Founded right here in the heart of Rawalakot, Speedy was born from a simple belief — great food should tell the story of the land it comes from. We work with local farmers, artisan producers, and passionate growers to bring you a dining experience unlike any other in AJK.
+        </p>
+        <div class="about-feature">
+          <div class="about-icon"><i class="fas fa-seedling"></i></div>
+          <div>
+            <h6>Farm-to-Table Philosophy</h6>
+            <p>Seasonal menus built around what's freshest from our local farming partners.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-icon"><i class="fas fa-hat-chef"></i></div>
+          <div>
+            <h6>Master Chefs</h6>
+            <p>Our team brings world-class culinary skill to every plate we serve.</p>
+          </div>
+        </div>
+        <div class="about-feature">
+          <div class="about-icon"><i class="fas fa-heart"></i></div>
+          <div>
+            <h6>Made with Love</h6>
+            <p>Every dish is plated by hand, seasoned with care, and served with warmth.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ TESTIMONIALS ══════════════ -->
+<section class="testimonials">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-label">What Guests Say</p>
+      <h2 class="section-title">Loved by Thousands</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Absolute perfection. The food quality is outstanding — I've eaten at many restaurants and Speedy holds its own easily. Highly recommended!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/80?img=47" class="testi-avatar" alt=""/>
+            <div>
+              <div class="testi-name">Ahmed Raza</div>
+              <div class="testi-role">Food Blogger, AJK</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"We celebrated our anniversary here and it was magical. The staff made everything special — the burgers and desserts alone are worth the trip."</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/80?img=32" class="testi-avatar" alt=""/>
+            <div>
+              <div class="testi-name">Zara & Bilal</div>
+              <div class="testi-role">Regular Guests</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="testi-card">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The ambiance, the service, the flavors — every single element was flawless. The Speedy Smash Burger is the best I've had in Rawalakot!"</p>
+          <div class="testi-author">
+            <img src="https://i.pravatar.cc/80?img=58" class="testi-avatar" alt=""/>
+            <div>
+              <div class="testi-name">Usman Tariq</div>
+              <div class="testi-role">Travel Blogger</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CONTACT ═══════════════════ -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="text-center mb-5">
+      <p class="section-label">Get in Touch</p>
+      <h2 class="section-title">Reserve Your Table</h2>
+      <div class="section-divider mx-auto"></div>
+      <p class="text-muted" style="max-width:460px;margin:0 auto">Book a table or drop us a message — we'd love to hear from you.</p>
+    </div>
+    <div class="row g-4 align-items-start">
+
+      <!-- Reservation Form -->
+      <div class="col-lg-7">
+        <div class="contact-card">
+          <h5 class="mb-4" style="font-family:'Cormorant Garamond',serif;color:#0d3d3a;font-size:1.6rem">Make a Reservation</h5>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <label class="form-label">Your Name</label>
+              <input type="text" class="form-control" placeholder="Your full name"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="you@example.com"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Phone Number</label>
+              <input type="tel" class="form-control" placeholder="+92 300 0000000"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Guests</label>
+              <select class="form-select">
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4–6 Guests</option>
+                <option>7+ Guests</option>
+              </select>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Date</label>
+              <input type="date" class="form-control"/>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label">Time</label>
+              <select class="form-select">
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>3:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Special Requests</label>
+              <textarea class="form-control" placeholder="Allergies, dietary restrictions, special occasions…"></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-submit">Confirm Reservation <i class="fas fa-arrow-right ms-2"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-lg-5">
+        <div class="contact-card h-100">
+          <h5 class="mb-4" style="font-family:'Cormorant Garamond',serif;color:#0d3d3a;font-size:1.6rem">Find Us</h5>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h6>Address</h6>
+              <p>Main Bazar, Rawalakot<br>Azad Jammu & Kashmir</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h6>Phone</h6>
+              <p>+92 300 0000000</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h6>Email</h6>
+              <p>speedy@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h6>Hours</h6>
+              <p>Mon–Fri: 12pm – 10pm<br>Sat–Sun: 11am – 11pm</p>
+            </div>
+          </div>
+          <div class="map-embed">
+            <span><i class="fas fa-map-marked-alt me-2"></i>Main Bazar, Rawalakot, AJK</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="footer-brand">Sp<span>ee</span>dy</div>
+        <p class="footer-tagline">Fine food, warm hearts, unforgettable memories.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <p class="footer-heading">Menu</p>
+        <ul class="footer-links">
+          <li><a href="#">Starters</a></li>
+          <li><a href="#">Main Course</a></li>
+          <li><a href="#">Desserts</a></li>
+          <li><a href="#">Drinks</a></li>
+          <li><a href="#">Specials</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-2 col-md-6 col-6">
+        <p class="footer-heading">Explore</p>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#">Chef's Table</a></li>
+          <li><a href="#">Private Events</a></li>
+          <li><a href="#">Gift Cards</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3 col-md-6">
+        <p class="footer-heading">Opening Hours</p>
+        <div class="footer-hours">
+          <p>Monday – Friday<br><span>12:00 PM – 10:00 PM</span></p>
+          <p>Saturday – Sunday<br><span>11:00 AM – 11:00 PM</span></p>
+          <p style="margin-top:.8rem">Kitchen closes 30 min before.</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+        <p>© 2024 Speedy Restaurant, Rawalakot AJK. All rights reserved.</p>
+        <p>Crafted with <i class="fas fa-heart" style="color:#e8922a"></i> for food lovers.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Sticky nav shadow on scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('mainNav').classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  // Smooth scroll for nav links
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Add to cart button feedback
+  document.querySelectorAll('.btn-add').forEach(btn => {
+    btn.addEventListener('click', function () {
+      this.innerHTML = '<i class="fas fa-check me-1"></i>Added';
+      this.style.background = '#2eab9a';
+      setTimeout(() => {
+        this.innerHTML = '<i class="fas fa-plus me-1"></i>Add';
+        this.style.background = '';
+      }, 1800);
+    });
+  });
+</script>
+</body>
+</html>
